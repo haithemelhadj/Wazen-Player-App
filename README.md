@@ -16,6 +16,8 @@ Installez d’abord **Wazen Player**, puis les extensions de votre choix.
 | Wazen Playlists · Spotify JSON exports | [Android](https://github.com/haithemelhadj/Wazen-Player-App/releases/latest/download/wazen-spotify-android.apk) | [Windows x64](https://github.com/haithemelhadj/Wazen-Player-App/releases/latest/download/wazen-spotify-windows-x64.zip) |
 | Wazen Downloads · permitted YouTube links | [Android](https://github.com/haithemelhadj/Wazen-Player-App/releases/latest/download/wazen-youtube-android.apk) | [Windows x64](https://github.com/haithemelhadj/Wazen-Player-App/releases/latest/download/wazen-youtube-windows-x64.zip) |
 
+[Licenses and third-party sources · Licences et sources tierces](NOTICE.md)
+
 Download only the apps you want. Find version notes and checksums under [Releases](https://github.com/haithemelhadj/Wazen-Player-App/releases).
 
 ## Installation
