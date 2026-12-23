@@ -1,0 +1,6 @@
+# Keep this repository limited to release documentation.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/NOTICE.md
