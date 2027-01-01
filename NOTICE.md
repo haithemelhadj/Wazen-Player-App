@@ -6,7 +6,7 @@ The [MIT license](LICENSE) covers this repository’s documentation and the orig
 
 La [licence MIT](LICENSE) couvre la documentation et le code original de Wazen sous licence MIT distribué sous forme compilée. Le dépôt de développement reste privé. Les composants tiers conservent leurs licences respectives. Conservez les mentions applicables lors de toute redistribution.
 
-## Player 159 · Playlists 160 · Downloads 161
+## Player 171 · Playlists 160 · Downloads 161
 
 All six packages include Flutter and dependency notices in the Flutter asset named NOTICES.Z. The Downloads packages also include assets/notices. The Windows Downloads ZIP contains tools/licenses with the tool licenses, third-party credits and exact archive hashes.
 
